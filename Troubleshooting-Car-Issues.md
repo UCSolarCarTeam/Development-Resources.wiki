@@ -19,8 +19,13 @@ The following is a guide on common reasons why things in the car can fail. This 
 * Use telemetry views to see if driver controls is telling the lights board to turn on a light, and if the lights board thinks that light is turned on (Lights status)
 * Check if the light is plugged in correctly, and if there is no damage to the lights board connections
 
-### Car battery tripped
+### Car Battery Tripped
 * Check battery status to see if the voltages, currents, and temperatures are too high/low
+
+### Motors are not reacting
+* Make sure motors are plugged in and connected to the CAN network
+* Check driver controls to see if the pedals are registered properly
+* Plug into the motor controller with the [CAN ethernet bridge](https://www.tritium.com.au/products/racing-products/) to see what's up, use the bridge configuration software
 
 ## Telemetry Server
 
